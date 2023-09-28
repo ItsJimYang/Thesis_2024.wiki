@@ -14,3 +14,19 @@
 - Finish the MI course
 - Have a basic understanding of the cloud computing ideas
 - Check out the UI of the chatbot
+
+## Meeting 2: 2023/09/27
+### Meeting Notes
+- Discussed and drawn a sketch the abstract of the system architecture to be implemented
+- Discussed technical goals of the project
+- New jargon
+  - Watcher: function responsible for limit the chat within the scope of smoking therapy
+  - Guider: function responsible for guiding gpt-4 model to produce better MI output
+- Discussed thesis proposal and broke down the components of the proposal 
+  - Goal, Objective ... 
+
+### Objectives before next meeting
+- Finish thesis proposal 
+- Complete a diagram of the system going to be implemented 
+- Try to clone the front end to local drive and run it
+

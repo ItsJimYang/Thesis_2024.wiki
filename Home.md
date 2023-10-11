@@ -31,6 +31,8 @@
 - Try to clone the front end to local drive and run it
 My understanding of the system
 
+
+
 <img width="994" alt="Screenshot 2023-10-10 at 10 17 14 PM" src="https://github.com/ItsJimYang/Thesis_2024/assets/56877667/2f8eda15-2d35-4b76-81aa-bbbe08c11ef4">
 
 

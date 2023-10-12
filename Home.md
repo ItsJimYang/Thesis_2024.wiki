@@ -31,4 +31,16 @@
 - Try to clone the front end to local drive and run it
 - <img width="994" alt="Screenshot 2023-10-10 at 10 17 14 PM" src="https://github.com/ItsJimYang/Thesis_2024/assets/56877667/2f8eda15-2d35-4b76-81aa-bbbe08c11ef4">
 
+## Meeting 3: 2023/10/11
+### Meeting Notes
+- Went over the thesis proposal, and corrected some use of terminologies
+- Talked through the general implementation of the first version of chatbot that only uses GPT-4 
+  - Two stage state machine (first to start convo, second to end convo)
+  - Use frontend to store convo into database in the end
+  - Need to create a variable to store context for GPT-4
+- Created AWS account, frontend, and backend   
+
+### Objectives before next meeting
+- Set up frontend and backend
+- Understand the code for the implementation steps 
 

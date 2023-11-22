@@ -44,3 +44,15 @@
 - Set up frontend and backend
 - Understand the code for the implementation steps 
 
+## Meeting 4: 2023/11/08
+### Meeting Notes
+- Went over graduate school informations 
+- Invited to reading group
+- Updated progress on MI-Bot
+  - Fixing backend bugs
+  - Learning to use AWS
+
+### Objectives before next meeting
+- Set up frontend and backend
+- Make existing GPT4_Reflection branch work with backend and frontend connected.
+

@@ -56,3 +56,12 @@
 - Set up frontend and backend
 - Make existing GPT4_Reflection branch work with backend and frontend connected.
 
+## Meeting 8: 2024/01/17
+### Meeting Notes
+- Went over progress update assignment.
+- Took notes on the literature review suggestions
+
+
+### Objectives before next meeting
+- Finish implementing free-flow gpt-4 on the chatbot.
+

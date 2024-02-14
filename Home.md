@@ -65,3 +65,16 @@
 ### Objectives before next meeting
 - Finish implementing free-flow gpt-4 on the chatbot.
 
+## Meeting 9: 2024/01/31
+### Meeting Notes
+- Displayed the basic implementation of GPT-4 version of the MIBot. 
+- Discussed the future steps for the next meeting
+   - Record conversation sessions
+   - Generate a metric
+   - Improve prompting
+   - Test out the new GPT-4 Bot after the prompting and evaluate the performance of the chatbot
+
+
+### Objectives before next meeting
+- Complete the future steps listed in meeting notes
+

@@ -78,3 +78,17 @@
 ### Objectives before next meeting
 - Complete the future steps listed in meeting notes
 
+## Meeting 9: 2024/02/28
+### Meeting Notes
+- Went over bug
+- Updated progress
+
+
+### Objectives before next meeting
+- Implement Guide
+  - One GPT to detect if the chatbot response is M.I consistent
+  - One GPT to generate suggestion for the chatbot to generate a M.I consistent response if the original output is non M.I consistent  
+- Implement Watcher
+  - One GPT to check if the user input has went off-topic
+- Develop evaluation metric 
+- Experiment on the GPT chatbot with the Guide and Watcher
